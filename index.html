@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Essentials -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Bodmin Dragon FC — New Website Coming Soon</title>
+  <meta name="description"
+        content="Bodmin Dragon FC are a re-formed amateur sports team playing in the St Piran Football League! New website coming soon.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/favicon.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bodmin Dragon FC — New Website Coming Soon">
+  <meta property="og:description"
+        content="Bodmin Dragon FC are a re-formed amateur sports team playing in the St Piran Football League! New website coming soon.">
+  <meta property="og:image" content="img/social.jpg">
+  <meta property="og:image:alt" content="Bodmin Dragon FC logo with dragon emblem">
+  <meta property="og:site_name" content="Bodmin Dragon FC">
+  <meta property="og:locale" content="en_GB">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bodmin Dragon FC — New Website Coming Soon">
+  <meta name="twitter:description"
+        content="Bodmin Dragon FC are a re-formed amateur sports team playing in the St Piran Football League!">
+  <meta name="twitter:image" content="social.jpg">
+
+  <!-- Theme colour for some browsers -->
+  <meta name="theme-color" content="#0f2739">
+
+  <!-- Fonts / CSS can follow here -->
+ 
+
+  <style>
+    :root{
+      --bg:#0f2739;        /* deep blue */
+      --fg:#ffffff;        /* white */
+      --accent:#ff914d;    /* warm accent from logo */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      line-height:1.4;
+    }
+    .wrap{
+      padding: 2rem;
+      max-width: 720px;
+      width: 100%;
+    }
+    img{
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      display:block;
+      margin: 0 auto 1.25rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+      background: #fff;
+    }
+    h1{
+      margin: 0 0 .5rem;
+      font-size: clamp(1.75rem, 3.5vw + .5rem, 3rem);
+      letter-spacing:.5px;
+    }
+    p.tag{
+      margin:.25rem 0 0;
+      font-size: clamp(1rem, 1.2vw + .5rem, 1.25rem);
+      opacity:.9;
+    }
+    .badge{
+      display:inline-block;
+      margin-top:1rem;
+      padding:.4rem .75rem;
+      border:1px solid rgba(255,255,255,.25);
+      border-radius:999px;
+      font-size:.95rem;
+      letter-spacing:.3px;
+      background: rgba(255,255,255,.06);
+    }
+    footer{
+      position: fixed;
+      bottom: .75rem;
+      left: 0; right: 0;
+      text-align:center;
+      font-size:.85rem;
+      color: rgba(255,255,255,.6);
+    }
+    .sr-only{
+      position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main">
+    <img src="img/logo.svg" alt="Bodmin Dragon Football Club crest">
+    <h1>Bodmin Dragon FC</h1>
+    <p class="tag">New website coming soon</p>
+    <!-- <div class="badge" aria-hidden="true">🔥 Kick-off soon</div> -->
+  </main>
+  <footer>
+    <span>&copy; <span id="year"></span> Bodmin Dragon FC</span>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
